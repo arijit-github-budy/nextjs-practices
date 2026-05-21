@@ -1,0 +1,43 @@
+{
+  "HomePage": {
+    "title": "Willkommen",
+    "description": "Das ist die deutsche Version"
+  },
+  "AboutPage": {
+    "title": "Über uns",
+    "description": "Erfahren Sie mehr über unser Unternehmen",
+    "content": "Wir sind ein führendes Technologieunternehmen, das sich auf Innovation und Exzellenz konzentriert."
+  },
+  "ContactPage": {
+    "title": "Kontakt",
+    "description": "Nehmen Sie Kontakt mit uns auf",
+    "form": {
+      "name": "Name",
+      "email": "E-Mail",
+      "subject": "Betreff",
+      "message": "Nachricht",
+      "submit": "Nachricht senden",
+      "namePlaceholder": "Geben Sie Ihren Namen ein",
+      "emailPlaceholder": "Geben Sie Ihre E-Mail ein",
+      "subjectPlaceholder": "Geben Sie den Betreff ein",
+      "messagePlaceholder": "Geben Sie Ihre Nachricht ein"
+    },
+    "info": {
+      "address": "Adresse",
+      "phone": "Telefon",
+      "email": "E-Mail",
+      "addressValue": "Hauptstraße 123, Stadt, Land",
+      "phoneValue": "+49 (0) 123 456789",
+      "emailValue": "kontakt@beispiel.de"
+    }
+  },
+  "Navigation": {
+    "home": "Startseite",
+    "about": "Über uns",
+    "contact": "Kontakt"
+  },
+  "routes": {
+    "about": "ueber-uns",
+    "contact": "kontakt"
+  }
+}

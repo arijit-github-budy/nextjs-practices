@@ -1,0 +1,43 @@
+{
+  "HomePage": {
+    "title": "Welcome",
+    "description": "This is the English version"
+  },
+  "AboutPage": {
+    "title": "About Us",
+    "description": "Learn more about our company",
+    "content": "We are a leading technology company focused on innovation and excellence."
+  },
+  "ContactPage": {
+    "title": "Contact Us",
+    "description": "Get in touch with us",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "submit": "Send Message",
+      "namePlaceholder": "Enter your name",
+      "emailPlaceholder": "Enter your email",
+      "subjectPlaceholder": "Enter subject",
+      "messagePlaceholder": "Enter your message"
+    },
+    "info": {
+      "address": "Address",
+      "phone": "Phone",
+      "email": "Email",
+      "addressValue": "123 Main Street, City, Country",
+      "phoneValue": "+1 (555) 123-4567",
+      "emailValue": "contact@example.com"
+    }
+  },
+  "Navigation": {
+    "home": "Home",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "routes": {
+      "about": "about",
+      "contact": "contact"
+    }
+}

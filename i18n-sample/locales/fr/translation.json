@@ -1,0 +1,43 @@
+{
+  "HomePage": {
+    "title": "Bienvenue",
+    "description": "Ceci est la version française"
+  },
+  "AboutPage": {
+    "title": "À propos de nous",
+    "description": "En savoir plus sur notre entreprise",
+    "content": "Nous sommes une entreprise technologique leader axée sur l'innovation et l'excellence."
+  },
+  "ContactPage": {
+    "title": "Contact",
+    "description": "Contactez-nous",
+    "form": {
+      "name": "Nom",
+      "email": "E-mail",
+      "subject": "Sujet",
+      "message": "Message",
+      "submit": "Envoyer le message",
+      "namePlaceholder": "Entrez votre nom",
+      "emailPlaceholder": "Entrez votre e-mail",
+      "subjectPlaceholder": "Entrez le sujet",
+      "messagePlaceholder": "Entrez votre message"
+    },
+    "info": {
+      "address": "Adresse",
+      "phone": "Téléphone",
+      "email": "E-mail",
+      "addressValue": "123 Rue Principale, Ville, Pays",
+      "phoneValue": "+33 1 23 45 67 89",
+      "emailValue": "contact@exemple.fr"
+    }
+  },
+  "Navigation": {
+    "home": "Accueil",
+    "about": "À propos",
+    "contact": "Contact"
+  },
+  "routes": {
+    "about": "a-propos",
+    "contact": "kontakt"
+  }
+}

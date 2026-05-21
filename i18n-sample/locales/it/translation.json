@@ -1,0 +1,43 @@
+{
+  "HomePage": {
+    "title": "Benvenuto",
+    "description": "Questa è la versione italiana"
+  },
+  "AboutPage": {
+    "title": "Chi siamo",
+    "description": "Scopri di più sulla nostra azienda",
+    "content": "Siamo un'azienda tecnologica leader focalizzata sull'innovazione e l'eccellenza."
+  },
+  "ContactPage": {
+    "title": "Contatti",
+    "description": "Mettiti in contatto con noi",
+    "form": {
+      "name": "Nome",
+      "email": "E-mail",
+      "subject": "Oggetto",
+      "message": "Messaggio",
+      "submit": "Invia messaggio",
+      "namePlaceholder": "Inserisci il tuo nome",
+      "emailPlaceholder": "Inserisci la tua e-mail",
+      "subjectPlaceholder": "Inserisci l'oggetto",
+      "messagePlaceholder": "Inserisci il tuo messaggio"
+    },
+    "info": {
+      "address": "Indirizzo",
+      "phone": "Telefono",
+      "email": "E-mail",
+      "addressValue": "Via Principale 123, Città, Paese",
+      "phoneValue": "+39 06 1234 5678",
+      "emailValue": "contatto@esempio.it"
+    }
+  },
+  "Navigation": {
+    "home": "Home",
+    "about": "Chi siamo",
+    "contact": "Contatti"
+  },
+  "routes": {
+    "about": "chi-siamo",
+    "contact": "contatti"
+  }
+}
